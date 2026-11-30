@@ -69,6 +69,7 @@ leetcode-python/
 | 139 | Word Break | Medium | Dynamic Programming | [Solution](./dynamic_programming/word-break.py) | Competent | 2026-10-11 |
 | 141 | Linked List Cycle | Easy | Linked Lists | [Solution](./linked_lists/linked-list-cycle.py) | Competent | 2026-10-03 |
 | 146 | LRU Cache | Medium | Design | [Solution](./design/lru-cache.py) | Not Competent | 2026-10-11 |
+| 149 | Max Points on a Line | Hard | Math, Hash Table, Geometry | [Solution](./math/max-points-on-a-line.py) | Not Competent | 2026-11-29 |
 | 155 | Min Stack | Medium | Design | [Solution](./design/min-stack.py) | Competent | 2026-10-11 |
 | 162 | Find Peak Element | Medium | Binary Search | [Solution](./binary_search/find-peak-element.py) | Competent | 2026-08-15 |
 | 191 | Number of 1 Bits | Easy | Bitwise | [Solution](./bitwise/number-of-1-bits.py) | Needs Review | |
@@ -214,7 +215,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 177 solved | 102 competent | 26 needs review | 49 not competent
+**Stats**: 178 solved | 102 competent | 26 needs review | 50 not competent
 
 ## Problem Solution Pattern
 
