@@ -52,7 +52,7 @@ leetcode-python/
 | 62 | Unique Paths | Medium | Dynamic Programming | [Solution](./dynamic_programming/unique-paths.py) | Competent | 2026-10-05 |
 | 63 | Unique Paths II | Medium | Dynamic Programming | [Solution](./dynamic_programming/unique-paths-ii.py) | Competent | |
 | 64 | Minimum Path Sum | Medium | Dynamic Programming | [Solution](./dynamic_programming/minimum-path-sum.py) | Competent | |
-| 70 | Climbing Stairs | Easy | Dynamic Programming | [Solution](./dynamic_programming/climbing-stairs.py) | Competent | |
+| 70 | Climbing Stairs | Easy | Dynamic Programming | [Solution](./dynamic_programming/climbing-stairs.py) | Competent | 2026-11-29 |
 | 72 | Edit Distance | Hard | Dynamic Programming | [Solution](./dynamic_programming/edit-distance.py) | Competent | 2026-09-19 |
 | 75 | Sort Colors | Medium | Two Pointer | [Solution](./two_pointer/sort-colors.py) | Not Competent | 2026-10-03 |
 | 79 | Word Search | Medium | Backtracking | [Solution](./backtracking/word-search.py) | Competent | 2026-10-18 |
