@@ -104,6 +104,7 @@ leetcode-python/
 | 433 | Minimum Genetic Mutation | Medium | Graphs, BFS | [Solution](./graphs/minimum-genetic-mutation.py) | Needs Review | |
 | 435 | Non-overlapping Intervals | Medium | Intervals | [Solution](./intervals/non-overlapping-intervals.py) | Competent | 2026-10-03 |
 | 456 | 132 Pattern | Medium | Monotonic Stack | [Solution](./monotonic_stack/132-pattern.py) | Not Competent | 2026-11-08 |
+| 462 | Minimum Moves to Equal Array Elements II | Medium | Prefix Sum, Sorting | [Solution](./prefix_sum/minimum-moves-to-equal-array-elements-ii.py) | Needs Review | 2026-12-02 |
 | 516 | Longest Palindromic Subsequence | Medium | Dynamic Programming | [Solution](./dynamic_programming/longest-palindromic-subsequenc.py) | Competent | |
 | 518 | Coin Change II | Medium | Dynamic Programming | [Solution](./dynamic_programming/coin-change-ii.py) | Competent | |
 | 525 | Contiguous Array | Medium | Prefix Sum | [Solution](./prefix_sum/contiguous-array.py) | Competent | 2026-09-13 |
@@ -215,7 +216,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 178 solved | 102 competent | 27 needs review | 49 not competent
+**Stats**: 179 solved | 102 competent | 28 needs review | 49 not competent
 
 ## Problem Solution Pattern
 
