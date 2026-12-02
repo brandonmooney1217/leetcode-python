@@ -204,7 +204,7 @@ leetcode-python/
 | 2389 | Longest Subsequence With Limited Sum | Easy | Prefix Sum, Binary Search | [Solution](./prefix_sum/longest-subsequence-with-limited-sum.py) | Needs Review | |
 | 2461 | Maximum Sum of Distinct Subarrays With Length K | Medium | Sliding Window | [Solution](./sliding_window/maximum-sum-of-distinct-subarrays-with-length-k.py) | Needs Review | 2026-10-03 |
 | 2537 | Count the Number of Good Subarrays | Medium | Sliding Window | [Solution](./sliding_window/count-the-number-of-good-subarrays.py) | Competent | 2026-10-18 |
-| 2602 | Minimum Operations to Make All Array Elements Equal | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/minimum-operations-to-make-all-array-elements-equal.py) | Not Competent | |
+| 2602 | Minimum Operations to Make All Array Elements Equal | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/minimum-operations-to-make-all-array-elements-equal.py) | Needs Review | 2026-12-01 |
 | 2799 | Count Complete Subarrays in an Array | Medium | Sliding Window | [Solution](./sliding_window/count-complete-subarrays-in-an-array.py) | Competent | 2026-09-01 |
 | 2875 | Minimum Size Subarray in Infinite Array | Medium | Sliding Window | [Solution](./sliding_window/minimum-size-subarray-in-infinite-array.py) | Not Competent | 2026-10-25 |
 | 2958 | Length of Longest Subarray With at Most K Frequency | Medium | Sliding Window | [Solution](./sliding_window/length-of-longest-subarray-with-at-most-k-frequency.py) | Competent | 2026-10-18 |
@@ -215,7 +215,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 178 solved | 102 competent | 26 needs review | 50 not competent
+**Stats**: 178 solved | 102 competent | 27 needs review | 49 not competent
 
 ## Problem Solution Pattern
 
