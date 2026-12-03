@@ -1,44 +1,45 @@
+# LeetCode #1292 (Medium): https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/
+
 class Solution:
-    def maxSideLength(self, mat: List[List[int]], threshold: int) -> int:
-        m, n = len(mat), len(mat[0])
-        dp = [[0 for _ in range(n)] for _ in range(m)]
-        mx = max(m, n)
+    def maxSideLength(self, mat: list[list[int]], threshold: int) -> int:
 
-        for i in range(m):
-            for j in range(n):
-                up = dp[i-1][j] if (i-1) >= 0 else 0
-                left = dp[i][j-1] if (j-1) >= 0 else 0
-                diagonal = dp[i-1][j-1] if ((i-1) >= 0 and (j-1) >= 0) else 0
+        """
+        [1,1,3,2,4,3,2],
+        [1,1,3,2,4,3,2],
+        [1,1,3,2,4,3,2]
 
-                dp[i][j] += up + left + mat[i][j] - diagonal
+       [0, 0, 0, 0, 0, 0, 0, 0],
+       [0, 1, 2, 5, 7, 11, 14, 16], 
+       [0, 2, 4, 10, 14, 22, 28, 32], 
+       [0, 3, 6, 15, 21, 33, 42, 48]
+
+       [10,10,10,10,10,10],
+       [10,10,10,10,1,1],
+       [10,10,10,10,1,1]]
+
+
+       [0, 0, 0, 0, 0, 0, 0], 
+       [0, 10, 20, 30, 40, 50, 60], 
+       [0, 20, 40, 60, 80, 91, 102], 
+       [0, 30, 60, 90, 120, 132, 144]]
+
+        """
+        rows, cols = len(mat), len(mat[0])
+
+        dp = [[0 for _ in range(cols+1)] for _ in range(rows+1)]
+
+        for i in range(1, rows+1): 
+            for j in range(1, cols+1):
+                dp[i][j] = dp[i-1][j] + dp[i][j-1] + mat[i-1][j-1] - dp[i-1][j-1]
         res = 0
-        for i in range(m):
-            for j in range(n):
-                if i >= res and j >= res:
-                    k = res + 1
-                    row = i-k
-                    col = j-k
 
-                    top = dp[row][j] if row >= 0 else 0
-                    left = dp[i][col] if col >= 0 else 0
-                    diag = dp[row][col] if (row >= 0 and col >= 0) else 0
-
-                    sm = dp[i][j] + diag - top - left
-                    if sm <= threshold:
-                        res +=1
+        for i in range(1, rows+1):
+            for j in range(1, cols+1):
+                size = res + 1
+                if (i-size) < 0 or (j-size) < 0:
+                    continue
+                
+                sm = dp[i][j] - dp[i][j-size] - dp[i-size][j] + dp[i-size][j-size]
+                if sm <= threshold:
+                    res = max(res, size)
         return res
-
-
-    """
-    [
-    [1,1,3,2,4,3,2],
-    [1,1,3,2,4,3,2],
-    [1,1,3,2,4,3,2]
-    ]
-
-    [
-    [1, 2, 5,   7, 11, 14, 16],
-    [2, 4, 10, 14, 22, 28, 32],
-    [3, 6, 15, 21, 33, 42, 48]
-    ]
-    """
