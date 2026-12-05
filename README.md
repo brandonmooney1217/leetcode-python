@@ -116,7 +116,7 @@ leetcode-python/
 | 581 | Shortest Unsorted Continuous Subarray | Medium | Sorting, Monotonic Stack | [Solution](./sorting/shortest-unsorted-continuous-subarray.py) | Not Competent | 2026-11-07 |
 | 646 | Maximum Length of Pair Chain | Medium | Sorting, Greedy | [Solution](./sorting/maximum-length-of-pair-chain.py) | Competent | |
 | 647 | Palindromic Substrings | Medium | Dynamic Programming | [Solution](./dynamic_programming/palindromic-substrings.py) | Needs Review | 2026-10-16 |
-| 668 | Kth Smallest Number in Multiplication Table | Hard | Binary Search | [Solution](./binary_search/kth-smallest-number-in-multiplication-table.py) | Not Competent | 2026-08-14 |
+| 668 | Kth Smallest Number in Multiplication Table | Hard | Binary Search | [Solution](./binary_search/kth-smallest-number-in-multiplication-table.py) | Needs Review | 2026-12-04 |
 | 673 | Number of Longest Increasing Subsequence | Medium | Sorting, DP | [Solution](./sorting/number-of-longest-increasing-subsequence.py) | Competent | |
 | 684 | Redundant Connection | Medium | Graphs, Union Find | [Solution](./graphs/redundant-connection.py) | Competent | |
 | 687 | Longest Univalue Path | Medium | Trees | [Solution](./dynamic_programming/longest-univalue-path.py) | Needs Review | 2026-09-14 |
@@ -217,7 +217,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 180 solved | 105 competent | 29 needs review | 46 not competent
+**Stats**: 180 solved | 105 competent | 30 needs review | 45 not competent
 
 ## Problem Solution Pattern
 
