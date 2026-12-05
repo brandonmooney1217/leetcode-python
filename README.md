@@ -191,7 +191,7 @@ leetcode-python/
 | 1751 | Maximum Number of Events That Can Be Attended II | Hard | Dynamic Programming | [Solution](./dynamic_programming/maximum-number-of-events-that-can-be-attended-ii.py) | Not Competent | 2026-09-07 |
 | 1786 | Number of Restricted Paths From First to Last Node | Medium | Graphs, DP | [Solution](./graphs/number-of-restricted-paths-from-first-to-last-node.py) | Not Competent | |
 | 1856 | Maximum Subarray Min-Product | Hard | Monotonic Stack, Prefix Sum | [Solution](./monotonic_stack/maximum-subarray-min-product.py) | Not Competent | 2026-10-25 |
-| 1857 | Largest Color Value in a Directed Graph | Hard | Graphs, Topological Sort | [Solution](./graphs/largest-color-value-in-a-directed-graph.py) | Not Competent | 2026-08-11 |
+| 1857 | Largest Color Value in a Directed Graph | Hard | Graphs, Topological Sort | [Solution](./graphs/largest-color-value-in-a-directed-graph.py) | Competent | 2026-12-04 |
 | 1871 | Jump Game VII | Medium | Greedy, BFS | [Solution](./greedy/jump-game-vii.py) | Not Competent | 2026-09-19 |
 | 1893 | Check if All the Integers in a Range Are Covered | Easy | Line Sweep | [Solution](./line_sweep/check-if-all-the-integers-in-a-range-are-covered.py) | Not Competent | 2026-08-21 |
 | 1926 | Nearest Exit From Entrance in Maze | Medium | Greedy, BFS | [Solution](./greedy/nearest-exit-from-entrance-in-maze.py) | Competent | |
@@ -217,7 +217,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 180 solved | 104 competent | 29 needs review | 47 not competent
+**Stats**: 180 solved | 105 competent | 29 needs review | 46 not competent
 
 ## Problem Solution Pattern
 
