@@ -201,6 +201,7 @@ leetcode-python/
 | 2064 | Minimized Maximum of Products Distributed to Any Store | Medium | Binary Search | [Solution](./binary_search/minimized-maximum-of-products-distributed-to-any-store.py) | Competent | |
 | 2104 | Sum of Subarray Ranges | Medium | Monotonic Stack | [Solution](./monotonic_stack/sum-of-subarray-ranges.py) | Needs Review | 2026-11-22 |
 | 2187 | Minimum Time to Complete Trips | Medium | Binary Search | [Solution](./binary_search/minimum-time-to-complete-trips.py) | Competent | 2026-12-05 |
+| 2226 | Maximum Candies Allocated to K Children | Medium | Binary Search | [Solution](./binary_search/maximum-candies-allocated-to-k-children.py) | Competent | 2026-12-06 |
 | 2251 | Number of Flowers in Full Bloom | Hard | Line Sweep | [Solution](./line_sweep/number-of-flowers-in-full-bloom.py) | Needs Review | |
 | 2300 | Successful Pairs of Spells and Potions | Medium | Binary Search | [Solution](./binary_search/successful-pairs-of-spells-and-potions.py) | Competent | 2026-08-19 |
 | 2365 | Task Scheduler II | Medium | Greedy | [Solution](./greedy/task-scheduler-ii.py) | Competent | 2026-10-31 |
@@ -218,7 +219,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 181 solved | 106 competent | 31 needs review | 44 not competent
+**Stats**: 182 solved | 107 competent | 31 needs review | 44 not competent
 
 ## Problem Solution Pattern
 
