@@ -179,7 +179,7 @@ leetcode-python/
 | 1466 | Reorder Routes to Make All Paths Lead to the City Zero | Medium | Graphs, BFS | [Solution](./graphs/reorder-routes-to-make-all-paths-lead-to-the-city-zero.py) | Needs Review | |
 | 1482 | Minimum Number of Days to Make m Bouquets | Medium | Binary Search | [Solution](./binary_search/minimum-number-of-days-to-make-m-bouquets.py) | Competent | |
 | 1514 | Path with Maximum Probability | Medium | Graphs, Dijkstra | [Solution](./graphs/path-with-maximum-probability.py) | Competent | 2026-07-27 |
-| 1552 | Magnetic Force Between Two Balls | Medium | Binary Search | [Solution](./binary_search/magnetic-force-between-two-balls.py) | Not Competent | 2026-08-15 |
+| 1552 | Magnetic Force Between Two Balls | Medium | Binary Search | [Solution](./binary_search/magnetic-force-between-two-balls.py) | Needs Review | 2026-12-05 |
 | 1557 | Minimum Number of Vertices to Reach All Nodes | Medium | Graphs | [Solution](./graphs/minimum-number-of-vertices-to-reach-all-nodes.py) | Competent | |
 | 1575 | Count All Possible Routes | Medium | Dynamic Programming | [Solution](./dynamic_programming/count-all-possible-routes.py) | Competent | 2026-08-21 |
 | 1615 | Maximal Network Rank | Medium | Graphs | [Solution](./graphs/maximal-network-rank.py) | Competent | 2026-10-18 |
@@ -217,7 +217,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 180 solved | 105 competent | 30 needs review | 45 not competent
+**Stats**: 180 solved | 105 competent | 31 needs review | 44 not competent
 
 ## Problem Solution Pattern
 
