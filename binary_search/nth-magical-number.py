@@ -1,23 +1,22 @@
+# LeetCode #878 (Hard): https://leetcode.com/problems/nth-magical-number/
+import math
 class Solution:
     def nthMagicalNumber(self, n: int, a: int, b: int) -> int:
-        mx = max(b, a)
-        mn = min(a, b)
+        """
+        - number magical if divisible by a or b
+        - return the nth magical number
 
-        def gcd(a, b):
-            while b:
-                a, b = b, a%b
-            return a
 
-        lcm = mx / gcd(a, b) * mn
+        """
+        l, r = 1, min(a, b) * n
+        lcm = (a*b) // math.gcd(a, b)
 
-        left, right = 1, mn * n
-
-        while left < right:
-            mid = (left+right) //2
-            count = (mid//mn) + (mid//mx) - (mid//lcm)
+        while l < r:
+            mid = (l+r) //2
+            count = mid //a + mid //b - mid//lcm
 
             if count < n:
-                left = mid + 1
+                l = mid+1
             else:
-                right = mid
-        return left % (10**9 + 7)
+                r = mid
+        return l % (10**9 + 7)

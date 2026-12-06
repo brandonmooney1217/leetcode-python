@@ -137,7 +137,7 @@ leetcode-python/
 | 856 | Score of Parentheses | Medium | Stack | [Solution](./stack/score-of-parentheses.py) | Competent | 2026-10-03 |
 | 864 | Shortest Path to Get All Keys | Hard | Graphs, BFS | [Solution](./graphs/shortest-path-to-get-all-keys.py) | Needs Review | 2026-10-18 |
 | 875 | Koko Eating Bananas | Medium | Binary Search | [Solution](./binary_search/koko-eating-bananas.py) | Competent | 2026-10-03 |
-| 878 | Nth Magical Number | Hard | Binary Search, Math | [Solution](./binary_search/nth-magical-number.py) | Not Competent | 2026-08-14 |
+| 878 | Nth Magical Number | Hard | Binary Search, Math | [Solution](./binary_search/nth-magical-number.py) | Not Competent | 2026-12-05 |
 | 879 | Profitable Schemes | Hard | Dynamic Programming | [Solution](./dynamic_programming/profitable-schemes.py) | Needs Review | 2026-10-18 |
 | 881 | Boats to Save People | Medium | Two Pointer | [Solution](./two_pointer/boats-to-save-people.py) | Competent | 2026-10-25 |
 | 886 | Possible Bipartition | Medium | Graphs, DFS | [Solution](./graphs/possible-bipartition.py) | Needs Review | 2026-10-18 |
