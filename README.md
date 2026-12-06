@@ -95,6 +95,7 @@ leetcode-python/
 | 343 | Integer Break | Medium | Dynamic Programming | [Solution](./dynamic_programming/integer-break.py) | Not Competent | 2026-09-07 |
 | 354 | Russian Doll Envelopes | Hard | Dynamic Programming, Binary Search | [Solution](./dynamic_programming/russian-doll-envelopes.py) | Competent | 2026-10-31 |
 | 377 | Combination Sum IV | Medium | Dynamic Programming | [Solution](./dynamic_programming/combination-sum-iv.py) | Competent | |
+| 378 | Kth Smallest Element in a Sorted Matrix | Medium | Binary Search, Matrix | [Solution](./binary_search/kth-smallest-element-in-a-sorted-matrix.py) | Not Competent | 2026-12-06 |
 | 380 | Insert Delete GetRandom O(1) | Medium | Design | [Solution](./design/insert-delete-getrandom-o1.py) | Not Competent | 2026-10-11 |
 | 384 | Shuffle an Array | Medium | Design | [Solution](./design/shuffle-an-array.py) | Not Competent | 2026-10-11 |
 | 394 | Decode String | Medium | Stack | [Solution](./stack/decode-string.py) | Not Competent | 2026-10-03 |
@@ -220,7 +221,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 183 solved | 108 competent | 31 needs review | 44 not competent
+**Stats**: 184 solved | 108 competent | 31 needs review | 45 not competent
 
 ## Problem Solution Pattern
 
