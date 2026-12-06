@@ -164,6 +164,7 @@ leetcode-python/
 | 1235 | Maximum Profit in Job Scheduling | Hard | Dynamic Programming | [Solution](./dynamic_programming/maximum-profit-in-job-scheduling.py) | Not Competent | 2026-09-07 |
 | 1248 | Count Number of Nice Subarrays | Medium | Prefix Sum, Sliding Window | [Solution](./prefix_sum/count-number-of-nice-subarrays.py) | Competent | 2026-11-22 |
 | 1254 | Number of Closed Islands | Medium | Graphs, DFS | [Solution](./graphs/number-of-closed-islands.py) | Needs Review | 2026-10-18 |
+| 1283 | Find the Smallest Divisor Given a Threshold | Medium | Binary Search | [Solution](./binary_search/find-the-smallest-divisor-given-a-threshold.py) | Competent | 2026-12-06 |
 | 1288 | Remove Covered Intervals | Medium | Intervals | [Solution](./intervals/remove-covered-intervals.py) | Competent | 2026-11-01 |
 | 1292 | Maximum Side Length of a Square with Sum Less than or Equal to Threshold | Medium | Dynamic Programming | [Solution](./dynamic_programming/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold.py) | Needs Review | 2026-12-03 |
 | 1293 | Shortest Path in a Grid with Obstacles Elimination | Hard | BFS, Graphs | [Solution](./dynamic_programming/shortest-path-in-a-grid-with-obstacles-elimination.py) | Not Competent | |
@@ -219,7 +220,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 182 solved | 107 competent | 31 needs review | 44 not competent
+**Stats**: 183 solved | 108 competent | 31 needs review | 44 not competent
 
 ## Problem Solution Pattern
 
