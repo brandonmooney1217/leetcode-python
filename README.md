@@ -81,6 +81,7 @@ leetcode-python/
 | 207 | Course Schedule | Medium | Graphs, Topological Sort | [Solution](./graphs/course-schedule.py) | Competent | 2026-10-05 |
 | 209 | Minimum Size Subarray Sum | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/minimum-size-subarray-sum.py) | Needs Review | |
 | 210 | Course Schedule II | Medium | Graphs, Topological Sort | [Solution](./graphs/course-schedule-ii.py) | Competent | 2026-12-03 |
+| 211 | Design Add and Search Words Data Structure | Medium | Trie, DFS | [Solution](./trie/design-add-and-search-words-data-structure.py) | Needs Review | 2026-12-06 |
 | 221 | Maximal Square | Medium | Dynamic Programming | [Solution](./dynamic_programming/maximal-square.py) | Competent | 2026-10-11 |
 | 223 | Rectangle Area | Medium | Math, Geometry | [Solution](./math/rectangle-area.py) | Not Competent | 2026-11-29 |
 | 231 | Power of Two | Easy | Bitwise | [Solution](./bitwise/power-of-two.py) | Not Competent | |
@@ -224,7 +225,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 185 solved | 108 competent | 31 needs review | 46 not competent
+**Stats**: 186 solved | 108 competent | 32 needs review | 46 not competent
 
 ## Problem Solution Pattern
 
