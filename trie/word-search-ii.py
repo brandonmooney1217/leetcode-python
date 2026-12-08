@@ -40,18 +40,17 @@ class Solution:
         node = trie.root
         res = []
 
-        def dfs(r, c, node, curr):
-            print(r,c,curr)
+        def dfs(r, c, parent, curr):
             if r not in range(rows) or c not in range(cols):
                 return
             if (r, c) in seen:
                 return
             
             char = board[r][c]
-            if char not in node.children:
+            if char not in parent.children:
                 return
             
-            node = node.children[char]
+            node = parent.children[char]
             curr.append(char)
             seen.add((r,c))
 
@@ -64,6 +63,8 @@ class Solution:
                 dfs(r+dr, c+dc, node, curr)
             seen.remove((r,c))
             curr.pop()
+            if not node.children and not node.leaf:
+                del parent.children[char]
 
         for word in words:
             trie.insert(word)
@@ -73,6 +74,5 @@ class Solution:
             for c in range(cols):
                 dfs(r, c, node, [])
 
-        
         
         return res
