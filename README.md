@@ -61,7 +61,7 @@ leetcode-python/
 | 84 | Largest Rectangle in Histogram | Hard | Monotonic Stack | [Solution](./monotonic_stack/largest-rectangle-in-histogram.py) | Needs Review | 2026-11-08 |
 | 91 | Decode Ways | Medium | Dynamic Programming | [Solution](./dynamic_programming/decode-ways.py) | Needs Review | 2026-10-11 |
 | 97 | Interleaving String | Medium | Dynamic Programming | [Solution](./dynamic_programming/interleaving-string.py) | Competent | |
-| 113 | Path Sum II | Medium | Backtracking, Trees | [Solution](./backtracking/path-sum-ii.py) | Not Competent | 2026-10-05 |
+| 113 | Path Sum II | Medium | Backtracking, Trees | [Solution](./backtracking/path-sum-ii.py) | Competent | 2026-12-08 |
 | 115 | Distinct Subsequences | Hard | Dynamic Programming | [Solution](./dynamic_programming/distinct-subsequences.py) | Competent | |
 | 121 | Best Time to Buy and Sell Stock | Easy | Dynamic Programming | [Solution](./dynamic_programming/best-time-to-buy-and-sell-stock.py) | Competent | |
 | 122 | Best Time to Buy and Sell Stock II | Medium | Dynamic Programming | [Solution](./dynamic_programming/best-time-to-buy-and-sell-stock-ii.py) | Competent | |
@@ -230,7 +230,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 191 solved | 108 competent | 34 needs review | 49 not competent
+**Stats**: 191 solved | 109 competent | 34 needs review | 48 not competent
 
 ## Problem Solution Pattern
 
