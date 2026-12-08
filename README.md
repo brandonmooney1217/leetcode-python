@@ -130,6 +130,7 @@ leetcode-python/
 | 695 | Max Area of Island | Medium | Graphs, DFS | [Solution](./graphs/max-area-of-island.py) | Competent | |
 | 698 | Partition to K Equal Sum Subsets | Medium | Backtracking | [Solution](./backtracking/partition-to-k-equal-sum-subsets.py) | Not Competent | 2026-10-18 |
 | 713 | Subarray Product Less Than K | Medium | Sliding Window | [Solution](./sliding_window/subarray-product-less-than-k.py) | Competent | 2026-10-18 |
+| 720 | Longest Word in Dictionary | Medium | Trie, Sorting | [Solution](./trie/longest-word-in-dictionary.py) | Needs Review | 2026-12-07 |
 | 721 | Accounts Merge | Medium | Graphs, Union Find | [Solution](./graphs/accounts-merge.py) | Not Competent | 2026-10-12 |
 | 739 | Daily Temperatures | Medium | Stack | [Solution](./stack/daily-temperatures.py) | Competent | 2026-10-03 |
 | 740 | Delete and Earn | Medium | Dynamic Programming | [Solution](./dynamic_programming/delete-and-earn.py) | Competent | 2026-10-31 |
@@ -228,7 +229,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 189 solved | 108 competent | 33 needs review | 48 not competent
+**Stats**: 190 solved | 108 competent | 34 needs review | 48 not competent
 
 ## Problem Solution Pattern
 
