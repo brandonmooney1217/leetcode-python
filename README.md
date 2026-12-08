@@ -124,6 +124,7 @@ leetcode-python/
 | 648 | Replace Words | Medium | Trie | [Solution](./trie/replace-words.py) | Not Competent | 2026-12-06 |
 | 668 | Kth Smallest Number in Multiplication Table | Hard | Binary Search | [Solution](./binary_search/kth-smallest-number-in-multiplication-table.py) | Needs Review | 2026-12-04 |
 | 673 | Number of Longest Increasing Subsequence | Medium | Sorting, DP | [Solution](./sorting/number-of-longest-increasing-subsequence.py) | Competent | |
+| 677 | Map Sum Pairs | Medium | Trie, Design | [Solution](./trie/map-sum-pairs.py) | Not Competent | 2026-12-07 |
 | 684 | Redundant Connection | Medium | Graphs, Union Find | [Solution](./graphs/redundant-connection.py) | Competent | |
 | 687 | Longest Univalue Path | Medium | Trees | [Solution](./dynamic_programming/longest-univalue-path.py) | Needs Review | 2026-09-14 |
 | 695 | Max Area of Island | Medium | Graphs, DFS | [Solution](./graphs/max-area-of-island.py) | Competent | |
@@ -227,7 +228,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 188 solved | 108 competent | 33 needs review | 47 not competent
+**Stats**: 189 solved | 108 competent | 33 needs review | 48 not competent
 
 ## Problem Solution Pattern
 
