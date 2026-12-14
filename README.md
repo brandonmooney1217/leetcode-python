@@ -49,6 +49,7 @@ leetcode-python/
 | 34 | Find First and Last Position of Element in Sorted Array | Medium | Binary Search | [Solution](./binary_search/find-first-and-last-position-of-element-in-sorted-array.py) | Not Competent | 2026-08-15 |
 | 39 | Combination Sum | Medium | Backtracking | [Solution](./backtracking/combination-sum.py) | Competent | 2026-10-05 |
 | 45 | Jump Game II | Medium | Greedy | [Solution](./greedy/jump-game-ii.py) | Competent | 2026-10-11 |
+| 46 | Permutations | Medium | Backtracking | [Solution](./backtracking/permutations.py) | Needs Review | 2026-12-13 |
 | 55 | Jump Game | Medium | Greedy | [Solution](./greedy/jump-game.py) | Competent | 2026-09-19 |
 | 57 | Insert Interval | Medium | Intervals | [Solution](./intervals/insert-interval.py) | Competent | 2026-10-03 |
 | 62 | Unique Paths | Medium | Dynamic Programming | [Solution](./dynamic_programming/unique-paths.py) | Competent | 2026-10-05 |
@@ -231,7 +232,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 192 solved | 111 competent | 33 needs review | 48 not competent
+**Stats**: 193 solved | 111 competent | 34 needs review | 48 not competent
 
 ## Problem Solution Pattern
 
