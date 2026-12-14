@@ -41,6 +41,7 @@ leetcode-python/
 | 3 | Longest Substring Without Repeating Characters | Medium | Sliding Window | [Solution](./sliding_window/longest-substring-without-repeating-characters.py) | Competent | 2026-10-03 |
 | 11 | Container With Most Water | Medium | Two Pointer | [Solution](./two_pointer/container-with-most-water.py) | Competent | 2026-10-16 |
 | 15 | 3Sum | Medium | Two Pointer | [Solution](./two_pointer/3sum.py) | Competent | 2026-10-03 |
+| 17 | Letter Combinations of a Phone Number | Medium | Backtracking | [Solution](./backtracking/letter-combinations-of-a-phone-number.py) | Competent | 2026-12-13 |
 | 18 | 4Sum | Medium | Two Pointer | [Solution](./two_pointer/4-sum.py) | Competent | 2026-11-01 |
 | 20 | Valid Parentheses | Easy | Stack | [Solution](./stack/valid-parentheses.py) | Competent | 2026-10-03 |
 | 22 | Generate Parentheses | Medium | Backtracking | [Solution](./backtracking/generate-parentheses.py) | Competent | 2026-10-05 |
@@ -233,7 +234,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 194 solved | 112 competent | 34 needs review | 48 not competent
+**Stats**: 195 solved | 113 competent | 34 needs review | 48 not competent
 
 ## Problem Solution Pattern
 
