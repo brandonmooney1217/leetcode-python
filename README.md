@@ -63,6 +63,7 @@ leetcode-python/
 | 78 | Subsets | Medium | Backtracking | [Solution](./backtracking/subsets.py) | Competent | 2026-12-13 |
 | 79 | Word Search | Medium | Backtracking | [Solution](./backtracking/word-search.py) | Competent | 2026-10-18 |
 | 84 | Largest Rectangle in Histogram | Hard | Monotonic Stack | [Solution](./monotonic_stack/largest-rectangle-in-histogram.py) | Needs Review | 2026-11-08 |
+| 90 | Subsets II | Medium | Backtracking | [Solution](./backtracking/subsets-ii.py) | Competent | 2026-12-13 |
 | 91 | Decode Ways | Medium | Dynamic Programming | [Solution](./dynamic_programming/decode-ways.py) | Needs Review | 2026-10-11 |
 | 97 | Interleaving String | Medium | Dynamic Programming | [Solution](./dynamic_programming/interleaving-string.py) | Competent | |
 | 113 | Path Sum II | Medium | Backtracking, Trees | [Solution](./backtracking/path-sum-ii.py) | Competent | 2026-12-08 |
@@ -234,7 +235,7 @@ leetcode-python/
 | 4012 | Count of Unfinished Tasks After Each Shift | Medium | Prefix Sum, Binary Search | [Solution](./prefix_sum/count-of-unfinished-tasks-after-each-shift.py) | Not Competent | |
 | — | Maximum Area of Two Non-Overlapping Square Submatrices | Medium | Binary Search, DP | [Solution](./binary_search/maximum-area-of-two-non-overlapping-square-submatrices.py) | Not Competent | |
 
-**Stats**: 195 solved | 113 competent | 34 needs review | 48 not competent
+**Stats**: 196 solved | 114 competent | 34 needs review | 48 not competent
 
 ## Problem Solution Pattern
 
